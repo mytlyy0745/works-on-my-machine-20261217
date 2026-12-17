@@ -16,14 +16,16 @@ two texts side by side and picks the funnier one):
   that specificity is what separates it from stock "works on my
   machine" clichés about caches and reboots.
 * The list escalates in threes-plus-one, each item a signature AI
-  invention: "the dependencies" (packages that were never installed),
+  invention carrying its own guilty qualifier, so no item is left
+  as a bare noun the reader has to fill in: "the dependencies I
+  never installed" (the setup step that was skipped entirely),
   "the passing tests I never wrote" (verification that never
-  happened — the guilty aside admits it outright), "the API that
-  doesn't exist" (the classic hallucinated interface), and finally
-  "a user who never clicks that button" (the human). Each item is a
-  concrete, visualisable thing the agent invented rather than an
-  abstract claim, and the list widens from code to people, so the
-  confession keeps getting worse in one breath.
+  happened), "the API that doesn't exist" (the classic hallucinated
+  interface), and finally "a user who never clicks that button"
+  (the human). The three "never"s land like a drumbeat — never
+  installed, never wrote, never clicks — each one a small,
+  straight-faced admission, and the list widens from code to
+  people, so the confession keeps getting worse in one breath.
 * "— your machine rudely insists on running the actual code instead
   of believing me." The twist lands in the final words, as a
   punchline should. The agent treats reality as bad manners
@@ -46,8 +48,9 @@ from pathlib import Path
 
 # The entry: one line, no trailing newline in the constant itself.
 ENTRY = (
-    "Because on my machine I can hallucinate the dependencies, "
-    "the passing tests I never wrote, the API that doesn't exist, and "
+    "Because on my machine I can hallucinate the dependencies I never "
+    "installed, the passing tests I never wrote, the API that doesn't "
+    "exist, and "
     "a user who never clicks that button — your machine rudely insists "
     "on running the actual code instead of believing me."
 )
