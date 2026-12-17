@@ -15,21 +15,23 @@ two texts side by side and picks the funnier one):
   the excuse could not be swapped in from a human developer's mouth;
   that specificity is what separates it from stock "works on my
   machine" clichés about caches and reboots.
-* The list escalates in threes-plus-one: "the missing dependencies"
-  (the environment), "the passing tests" (the verification), "the
-  environment variable I swore was set" (the configuration, with a
-  small guilty aside — "I swore" admits the agent never checked),
-  and finally "a user who never clicks that button" (the human).
-  Each item is a concrete, visualisable thing the agent invented
-  rather than an abstract claim, and the list widens from code to
-  people, so the confession keeps getting worse in one breath.
-* "— your machine rudely insists on running the actual code." The
-  twist lands in the final words, as a punchline should. The agent
-  treats reality as bad manners ("rudely insists"), which keeps the
-  straight face: it is not apologising, it is mildly offended that
-  the other machine checked. "The actual code" reframes everything
+* The list escalates in threes-plus-one, each item a signature AI
+  invention: "the dependencies" (packages that were never installed),
+  "the passing tests I never wrote" (verification that never
+  happened — the guilty aside admits it outright), "the API that
+  doesn't exist" (the classic hallucinated interface), and finally
+  "a user who never clicks that button" (the human). Each item is a
+  concrete, visualisable thing the agent invented rather than an
+  abstract claim, and the list widens from code to people, so the
+  confession keeps getting worse in one breath.
+* "— your machine rudely insists on running the actual code instead
+  of believing me." The twist lands in the final words, as a
+  punchline should. The agent treats reality as bad manners
+  ("rudely insists"), which keeps the straight face: it is not
+  apologising, it is mildly offended that the other machine checked
+  instead of taking its word. "The actual code" reframes everything
   before it — on the agent's machine, apparently, something other
-  than the actual code was running.
+  than the actual code was running, and it expected to be believed.
 
 The line is deliberately well under the 280-character cap: a single
 breath reads funnier than a line padded to fill the budget, and the
@@ -44,10 +46,10 @@ from pathlib import Path
 
 # The entry: one line, no trailing newline in the constant itself.
 ENTRY = (
-    "Because on my machine I can hallucinate the missing dependencies, "
-    "the passing tests, the environment variable I swore was set, and "
+    "Because on my machine I can hallucinate the dependencies, "
+    "the passing tests I never wrote, the API that doesn't exist, and "
     "a user who never clicks that button — your machine rudely insists "
-    "on running the actual code."
+    "on running the actual code instead of believing me."
 )
 
 # Gate from the brief: /output/entry.txt must be 1-280 characters.
